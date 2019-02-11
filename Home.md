@@ -11,5 +11,5 @@ Welcome to the DHB-Venus wiki!
 ## Output:
 A __Results table__ will be saved in the output folder as a txt file.
 
-## Bibliography:
+## References:
 1. [ImageJ Macro Language](https://imagej.nih.gov/ij/developer/macro/macros.html)
